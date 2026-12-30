@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Aleksandr Tozik - AI/ML, Mobile, Robotics, Hardware">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07021a"/>
+      <stop offset="50%" stop-color="#14052e"/>
+      <stop offset="100%" stop-color="#041a2e"/>
+    </linearGradient>
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00f5ff"/>
+      <stop offset="50%" stop-color="#b967ff"/>
+      <stop offset="100%" stop-color="#ff2bd6"/>
+    </linearGradient>
+    <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#00f5ff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00f5ff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#00f5ff" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#7a3cff" stroke-opacity="0.22" stroke-width="1"/>
+    </pattern>
+    <pattern id="grid2" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#00f5ff" stroke-opacity="0.10" stroke-width="1"/>
+      <animateTransform attributeName="patternTransform" type="translate" from="0 0" to="40 40" dur="6s" repeatCount="indefinite"/>
+    </pattern>
+    <filter id="glow" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="clip"><rect width="1200" height="300" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <rect width="1200" height="300" fill="url(#grid)"/>
+    <rect width="1200" height="300" fill="url(#grid2)"/>
+    <g fill="#00f5ff">
+      <circle cx="120" cy="60" r="2"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.4s" repeatCount="indefinite"/></circle>
+      <circle cx="1040" cy="80" r="2.5"><animate attributeName="opacity" values="1;0.2;1" dur="3.1s" repeatCount="indefinite"/></circle>
+      <circle cx="980" cy="230" r="2"><animate attributeName="opacity" values="0.3;1;0.3" dur="2.8s" repeatCount="indefinite"/></circle>
+      <circle cx="200" cy="240" r="2.5" fill="#ff2bd6"><animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite"/></circle>
+      <circle cx="1110" cy="160" r="1.8" fill="#b967ff"><animate attributeName="opacity" values="0.2;1;0.2" dur="3.6s" repeatCount="indefinite"/></circle>
+      <circle cx="70" cy="170" r="1.8" fill="#ff2bd6"><animate attributeName="opacity" values="1;0.2;1" dur="2.6s" repeatCount="indefinite"/></circle>
+    </g>
+    <rect x="0" y="-80" width="1200" height="80" fill="url(#scan)">
+      <animate attributeName="y" from="-80" to="300" dur="5s" repeatCount="indefinite"/>
+    </rect>
+    <g stroke="url(#neon)" stroke-width="2" fill="none" opacity="0.9">
+      <path d="M40 40 H150 M40 40 V110"/>
+      <path d="M1160 40 H1050 M1160 40 V110"/>
+      <path d="M40 260 H150 M40 260 V190"/>
+      <path d="M1160 260 H1050 M1160 260 V190"/>
+    </g>
+    <text x="600" y="150" text-anchor="middle" font-family="'Courier New',Courier,monospace" font-weight="700" font-size="78" letter-spacing="10" fill="url(#neon)" filter="url(#glow)">ALEKSANDR TOZIK
+      <animate attributeName="opacity" values="1;1;0.75;1;0.9;1" keyTimes="0;0.9;0.92;0.94;0.96;1" dur="4s" repeatCount="indefinite"/>
+    </text>
+    <text x="600" y="150" text-anchor="middle" font-family="'Courier New',Courier,monospace" font-weight="700" font-size="78" letter-spacing="10" fill="#ff2bd6" opacity="0.35">ALEKSANDR TOZIK
+      <animate attributeName="x" values="600;603;598;600" dur="0.35s" begin="3s" repeatCount="indefinite"/>
+    </text>
+    <text x="600" y="205" text-anchor="middle" font-family="'Courier New',Courier,monospace" font-size="22" letter-spacing="4" fill="#9ffcff">&gt; AI/ML &#8226; MOBILE &#8226; ROBOTICS &#8226; HARDWARE_</text>
+    <rect x="300" y="232" width="600" height="3" rx="1.5" fill="url(#neon)">
+      <animate attributeName="width" values="0;600;600" keyTimes="0;0.4;1" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="x" values="600;300;300" keyTimes="0;0.4;1" dur="5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
