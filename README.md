@@ -25,19 +25,16 @@ Beyond that, I'm into **Robotics**, **Go**, **Godot** game development, and **Ha
 ## `> focus_areas`
 
 ```mermaid
-%%{init: {'theme':'dark'}}%%
 flowchart LR
-    JO(("Jo")):::core
-    JO --> AI["🤖 AI / ML<br/>custom AI bots & agents"]:::n
-    JO --> MOB["📱 Mobile Development<br/>.NET MAUI • Swift"]:::n
-    JO --> BE["⚙️ Backends & Payments<br/>C# / .NET"]:::n
-    JO --> ROB["🦾 Robotics"]:::n
-    JO --> GO["🐹 Go"]:::n
-    JO --> GD["🎮 Godot gamedev"]:::n
-    JO --> HW["🔌 Hardware / Firmware"]:::n
-    JO --> SEC["🛡️ Vulnerabilities & OSINT"]:::n
-    classDef core fill:#0d0221,stroke:#ff2bd6,stroke-width:3px,color:#ffffff
-    classDef n fill:#0d1117,stroke:#00f5ff,stroke-width:1.5px,color:#9ffcff
+    JO(("Jo"))
+    JO --> AI["🤖 AI / ML<br/>custom AI bots & agents"]
+    JO --> MOB["📱 Mobile Development<br/>.NET MAUI • Swift"]
+    JO --> BE["⚙️ Backends & Payments<br/>C# / .NET"]
+    JO --> ROB["🦾 Robotics"]
+    JO --> GO["🐹 Go"]
+    JO --> GD["🎮 Godot gamedev"]
+    JO --> HW["🔌 Hardware / Firmware"]
+    JO --> SEC["🛡️ Vulnerabilities & OSINT"]
 ```
 
 ## `> tech_stack`
