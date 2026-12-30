@@ -8,7 +8,6 @@
 
 <a href="https://www.linkedin.com/in/aleksandr-tozik/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://x.com/devAI007"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=00F5FF" alt="X" /></a>
-<a href="https://www.youtube.com/@gixer1755"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
 
 </div>
 
@@ -24,33 +23,35 @@ Beyond that, I'm into **Robotics**, **Go**, **Godot** game development, and **Ha
 
 ## `> focus_areas`
 
-```mermaid
-flowchart LR
-    JO(("Jo"))
-    JO --> AI["🤖 AI / ML<br/>custom AI bots & agents"]
-    JO --> MOB["📱 Mobile Development<br/>.NET MAUI • Swift"]
-    JO --> BE["⚙️ Backends & Payments<br/>C# / .NET"]
-    JO --> ROB["🦾 Robotics"]
-    JO --> GO["🐹 Go"]
-    JO --> GD["🎮 Godot gamedev"]
-    JO --> HW["🔌 Hardware / Firmware"]
-    JO --> SEC["🛡️ Vulnerabilities & OSINT"]
-```
+<table>
+  <tr>
+    <td align="center" width="25%">🤖<br/><b>AI / ML</b><br/><sub>custom AI bots &amp; agents</sub></td>
+    <td align="center" width="25%">📱<br/><b>Mobile Development</b><br/><sub>.NET MAUI • Swift</sub></td>
+    <td align="center" width="25%">⚙️<br/><b>Backends &amp; Payments</b><br/><sub>C# / .NET</sub></td>
+    <td align="center" width="25%">🛡️<br/><b>Vulnerabilities &amp; OSINT</b></td>
+  </tr>
+  <tr>
+    <td align="center" width="25%">🦾<br/><b>Robotics</b></td>
+    <td align="center" width="25%">🐹<br/><b>Go</b></td>
+    <td align="center" width="25%">🎮<br/><b>Godot gamedev</b></td>
+    <td align="center" width="25%">🔌<br/><b>Hardware / Firmware</b><br/><sub>Arduino • Raspberry Pi</sub></td>
+  </tr>
+</table>
 
 ## `> tech_stack`
 
 <table>
   <tr>
-    <td valign="middle"><b>🤖 AI / ML</b></td>
-    <td><img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow&theme=dark" alt="Python, PyTorch, TensorFlow" /></td>
+    <td valign="middle"><b>⚙️ C# / .NET &amp; Payments</b></td>
+    <td><img src="https://skillicons.dev/icons?i=cs,dotnet,go,postgres,docker&theme=dark" alt="C#, .NET, Go, PostgreSQL, Docker" /></td>
   </tr>
   <tr>
     <td valign="middle"><b>📱 Mobile Development</b></td>
-    <td><img src="https://skillicons.dev/icons?i=swift,flutter,dotnet,kotlin&theme=dark" alt="Swift, Flutter, .NET MAUI, Kotlin" /></td>
+    <td><img src="https://skillicons.dev/icons?i=swift,dotnet,flutter,kotlin&theme=dark" alt="Swift, .NET MAUI, Flutter, Kotlin" /></td>
   </tr>
   <tr>
-    <td valign="middle"><b>⚙️ Backend &amp; Payments</b></td>
-    <td><img src="https://skillicons.dev/icons?i=cs,dotnet,go,postgres,docker&theme=dark" alt="C#, .NET, Go, PostgreSQL, Docker" /></td>
+    <td valign="middle"><b>🤖 AI / ML</b></td>
+    <td><img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow&theme=dark" alt="Python, PyTorch, TensorFlow" /></td>
   </tr>
   <tr>
     <td valign="middle"><b>🎮 Game Development</b></td>
@@ -74,7 +75,7 @@ flowchart LR
 
 <br/><br/>
 
-<img src="https://raw.githubusercontent.com/tozik/tozik/main/assets/languages.svg" width="100%" alt="Top languages in public original repositories" />
+<img src="https://raw.githubusercontent.com/tozik/tozik/main/assets/languages.svg" width="100%" alt="Top languages by number of public repositories, C++ and C excluded" />
 
 </div>
 
